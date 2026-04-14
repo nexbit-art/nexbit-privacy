@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Real-Time Translator Extension</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1e293b; line-height: 1.7; }
+  h1 { font-size: 24px; border-bottom: 2px solid #3b82f6; padding-bottom: 12px; }
+  h2 { font-size: 18px; margin-top: 32px; color: #334155; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 24px; }
+  .updated { color: #64748b; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Real-Time Translator Extension</h1>
+<p class="updated">Last updated: 2026-04-14</p>
+
+<h2>1. Introduction</h2>
+<p>Real-Time Translator ("the Extension") is a browser extension that provides live speech-to-text transcription, translation, and optional text-to-speech playback of browser tab audio and microphone input. This privacy policy explains what data the Extension accesses, how it is handled, where it is stored, and whether it is shared.</p>
+
+<h2>2. Data Collection</h2>
+<p>The Extension does <strong>not</strong> collect, transmit, or share any personal data with the Extension developer or any third party controlled by the developer. Specifically:</p>
+<ul>
+  <li>No personally identifiable information is collected.</li>
+  <li>No browsing history, URLs, or page content is collected.</li>
+  <li>No analytics, telemetry, tracking pixels, or usage metrics are collected.</li>
+  <li>No cookies are set by the Extension.</li>
+</ul>
+
+<h2>3. Data Handling</h2>
+<p>The Extension handles the following categories of data during normal operation:</p>
+<ul>
+  <li><strong>Audio data:</strong> When you activate speech capture, audio from your browser tab or microphone is streamed in real-time to the speech recognition service you have configured (e.g., Soniox, or your own self-hosted server). Audio is processed in-memory as a transient stream and is <strong>never recorded, stored, or cached</strong> by the Extension — either locally or remotely.</li>
+  <li><strong>Transcription and translation text:</strong> Text returned by the speech recognition and translation services is displayed in the Extension's panel. This text exists only in the browser's runtime memory and is discarded when the tab is closed or the panel is cleared.</li>
+  <li><strong>User preferences:</strong> Settings you configure (language pair, ASR provider, display preferences, TTS voice) are saved locally on your device using Chrome's <code>chrome.storage.local</code> API.</li>
+  <li><strong>API keys:</strong> If you enter API keys for third-party services (Soniox, ElevenLabs, DeepL, Google Cloud), these keys are stored locally on your device using Chrome's <code>chrome.storage.local</code> API. They are used solely to authenticate requests to the services you have configured.</li>
+</ul>
+
+<h2>4. Data Storage</h2>
+<p>All persistent data is stored <strong>locally on your device</strong> using Chrome's built-in <code>chrome.storage.local</code> API. Stored data includes:</p>
+<ul>
+  <li>Selected speech recognition provider and server URL</li>
+  <li>Source and target language preferences</li>
+  <li>Display settings (font size, panel position, show/hide original text)</li>
+  <li>TTS provider and voice preferences</li>
+  <li>API keys for user-configured services</li>
+</ul>
+<p>No data is stored on any server controlled by the Extension developer. You can delete all stored data at any time by uninstalling the Extension or clearing extension storage in your browser settings.</p>
+
+<h2>5. Data Sharing</h2>
+<p>The Extension does <strong>not</strong> share any data with the Extension developer or any third party, with one exception:</p>
+<ul>
+  <li><strong>User-configured backend services:</strong> When you activate speech capture, audio data is sent to the speech recognition service <em>you</em> have configured. Similarly, transcribed text may be sent to the translation service and TTS service <em>you</em> have configured. The Extension developer has no access to these connections or the data exchanged. The privacy policies of the respective third-party services (Soniox, Google Cloud, DeepL, ElevenLabs, Edge TTS) apply to data processed by those services.</li>
+</ul>
+<p>The Extension does not sell, transfer, or use user data for purposes unrelated to its core functionality. The Extension does not use or transfer user data to determine creditworthiness or for lending purposes.</p>
+
+<h2>6. Permissions</h2>
+<p>The Extension requests the following browser permissions, each used solely for its stated purpose:</p>
+<ul>
+  <li><strong>tabCapture:</strong> Capture audio from browser tabs for speech recognition.</li>
+  <li><strong>storage:</strong> Save user preferences locally on the device.</li>
+  <li><strong>activeTab:</strong> Identify the current tab to inject the translator panel.</li>
+  <li><strong>offscreen:</strong> Create an offscreen document for audio capture (required by Manifest V3).</li>
+  <li><strong>scripting:</strong> Inject the translator panel into tabs opened before the Extension was installed.</li>
+</ul>
+
+<h2>7. Children's Privacy</h2>
+<p>The Extension is not directed at children under 13 and does not knowingly collect any information from children.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>If this privacy policy is updated, the revised version will be posted at this URL with an updated date.</p>
+
+<h2>9. Contact</h2>
+<p>For privacy questions or concerns, contact: <a href="mailto:support@nexbit.art">support@nexbit.art</a></p>
+</body>
+</html>
